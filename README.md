@@ -36,7 +36,7 @@ This project analyses a dataset of 77 cereal products across 16 attributes to in
 - Shelf 2 had the highest average sugar content (9.62g).
 - Sugar content and consumer ratings showed a negative correlation (-0.76).
 - Fibre content and consumer ratings showed a positive correlation (+0.57).
-- Ten visualisations were developed to explore the dataset.
+- Created 13 visualisations across 10 analysis sections to explore the dataset.
 
 ## Project Structure
 
